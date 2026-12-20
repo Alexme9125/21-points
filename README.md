@@ -59,4 +59,4 @@ npm run lint    # 编译检查 @hotpot/engine 与 @hotpot/web
 
 ## 许可证
 
-[Apache-2.0](LICENSE)
+[GPL-3.0-only](LICENSE)
